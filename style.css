@@ -1,0 +1,219 @@
+/* ===================== FONT & RESET ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    color: #333;
+}
+
+/* ===================== NAVBAR ===================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: white;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: lime;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    font-size: 26px;
+}
+
+/* ===================== HOME SECTION ===================== */
+.home {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px;
+    align-items: center;
+    background: white;
+}
+
+.home-content {
+    max-width: 500px;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.btn-main {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    background: lime;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.banner-img {
+    width: 45%;
+    border-radius: 10px;
+}
+
+/* ===================== PRODUCTS ===================== */
+.products {
+    padding: 60px;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.product {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.product button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: lime;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ===================== CART ===================== */
+.cart {
+    position: fixed;
+    right: -350px;
+    top: 80px;
+    width: 300px;
+    height: 400px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    transition: .4s;
+    overflow-y: auto;
+    z-index: 200;
+}
+
+/* ===================== ABOUT ===================== */
+.about {
+    padding: 50px;
+    text-align: center;
+}
+
+/* ===================== REVIEW ===================== */
+.review {
+    background: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.review-box {
+    background: #efefef;
+    padding: 20px;
+    margin: 10px auto;
+    border-radius: 5px;
+    width: 60%;
+}
+
+/* ===================== CONTACT ===================== */
+.contact {
+    padding: 50px;
+    text-align: center;
+}
+
+.buy-mobile {
+    display: none;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+    background: lime;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+/* ===================== MOBILE RESPONSIVE ===================== */
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: white;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner-img {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .buy-mobile {
+        display: inline-block;
+        margin-top: 20px;
+        background: #25D366;
+        padding: 12px 20px;
+        color: white;
+        font-weight: 600;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+}

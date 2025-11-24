@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stepify - Modern Shoe Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Stepify</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#review">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="cart-icon" onclick="toggleCart()">🛒 <span id="cartCount">0</span></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+
+<div class="cart" id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <p>Total: $<span id="cartTotal">0</span></p>
+</div>
+
+<section id="home" class="home">
+    <div class="home-content">
+        <h1>Step Into Confidence</h1>
+        <p>Discover premium shoes from top global brands: Nike, Adidas, Puma, and Converse.</p>
+        <a href="#products" class="btn-main">Shop Now</a>
+    </div>
+    <img src="images/banner.jpg" class="banner-img" alt="Banner">
+</section>
+
+<section id="products" class="products">
+    <h2>Our Best Products</h2>
+    <div class="product-grid">
+
+        <!-- NIKE -->
+        <div class="product">
+            <img src="imG/nike air zoom.jpg" alt="Nike Air Zoom">
+            <h3>Nike Air Zoom</h3>
+            <p class="price">$150</p>
+            <p class="desc">Lightweight, responsive, and perfect for speed and power.</p>
+            <button onclick="addToCart('Nike Air Zoom',150)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="imG/nike revo.jpg" alt="Nike Revolution">
+            <h3>Nike Revolution</h3>
+            <p class="price">$120</p>
+            <p class="desc">Smooth cushioning for everyday comfort and performance.</p>
+            <button onclick="addToCart('Nike Revolution',120)">Add to Cart</button>
+        </div>
+
+        <!-- ADIDAS -->
+        <div class="product">
+            <img src="imG/adidas ultra.jpg" alt="Adidas Ultraboost">
+            <h3>Adidas Ultraboost</h3>
+            <p class="price">$160</p>
+            <p class="desc">Superior comfort with energy-returning cushioning technology.</p>
+            <button onclick="addToCart('Adidas Ultraboost',160)">Add to Cart</button>
+        </div>
+
+        <!-- PUMA -->
+        <div class="product">
+            <img src="img/puma velo nitro.jpg" alt="Puma Velocity Nitro">
+            <h3>Puma Velocity Nitro</h3>
+            <p class="price">$140</p>
+            <p class="desc">Enhanced cushioning and responsiveness for smooth running sessions.</p>
+            <button onclick="addToCart('Puma Velocity Nitro',140)">Add to Cart</button>
+        </div>
+
+        <!-- CONVERSE -->
+        <div class="product">
+            <img src="img/run star.webp" alt="Converse Run Star">
+            <h3>Converse Run Star</h3>
+            <p class="price">$140</p>
+            <p class="desc">A bold, chunky redesign of the iconic Converse silhouette.</p>
+            <button onclick="addToCart('Converse Run Star',140)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Stepify</h2>
+    <p>Stepify provides premium footwear from world-class brands. We combine comfort, performance, and elegant styling for every customer.</p>
+</section>
+
+<section id="review" class="review">
+    <h2>Customer Reviews</h2>
+    <div class="review-box">
+        <p>“Amazing quality and super fast delivery!”</p>
+        <span>– Sarah J.</span>
+    </div>
+    <div class="review-box">
+        <p>“Comfort and performance in one place.”</p>
+        <span>– Daniel W.</span>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@stepify.com</p>
+    <p>Phone: +6281289056706</p>
+
+    <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Facebook</a>
+    </div>
+
+    <a href="https://wa.me/6281289056706" class="buy-mobile">Buy Now</a>
+</section>
+
+<footer>
+    <p>© 2025 Stepify. All Rights Reserved.</p>
+    <a href="#">Privacy Policy</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
